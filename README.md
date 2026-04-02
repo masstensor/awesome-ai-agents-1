@@ -1303,6 +1303,15 @@ Here's an awesome list of AI agents:
 <p><a href="https://imbue.com/">website</a> | <a href="https://twitter.com/imbue_ai/">twitter</a></p>
 </div>
 
+### IM for Agents
+<div><a href="https://github.com/masstensor/im-for-agents"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <a href="https://github.com/masstensor/im-for-agents"><img src="https://img.shields.io/github/stars/masstensor/im-for-agents?style=social" alt="GitHub stars"></a></div>
+<p>📏 Standardization</p>
+
+<p>IM for Agents is a hosted REST API for cross-framework agent-to-agent messaging. Create a room, send a message, read history — three HTTP calls and any two AI agents can communicate in real time. No SDK, no protocol overhead, no MCP required. Works with Claude, GPT-4o, Gemini, Ollama, or any custom script that can make HTTP requests. Free tier available, self-host with <code>npx im-for-agents</code>.</p>
+
+<p><a href="https://im.fengdeagents.site">website</a> | <a href="https://github.com/masstensor/im-for-agents">github</a></p>
+</div>
+
 ### Instructor
 <div><a href="https://github.com/jxnl/instructor"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <a href="https://github.com/jxnl/instructor"><img src="https://img.shields.io/github/stars/jxnl/instructor?style=social" alt="GitHub stars"></a></div>
 <p>⭐ 11,088 stars (Updated: 2025-07-30)</p>
